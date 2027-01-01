@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xuan371m.github.io/teacher-desk/sitemap.xml
