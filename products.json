@@ -1,0 +1,246 @@
+{
+  "store": {
+    "name": "Teacher Desk",
+    "tagline": "Classroom organization, a semester planner and a tablet planner",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "priceNote": "One-time payment · USD"
+  },
+  "categories": [
+    {
+      "id": "printables",
+      "label": "Printables"
+    }
+  ],
+  "products": [
+    {
+      "slug": "hyperlinked-tablet-planner",
+      "title": "Undated Digital Planner for GoodNotes, Notability & Xodo",
+      "subtitle": "A calm terracotta-toned yearly planner PDF with 34 undated landscape pages and 438 real internal links — tabs on every page, reusable every year.",
+      "price": 12,
+      "category": "printables",
+      "format": "Hyperlinked PDF",
+      "formatLong": "Hyperlinked PDF (.pdf) — 34 pages, A4 landscape",
+      "bytes": 588227,
+      "cover": "covers/hyperlinked-tablet-planner.svg",
+      "coverAlt": "Undated Digital Planner for GoodNotes, Notability & Xodo cover — 34 hyperlinked pages, $12",
+      "accent": "#b4532a",
+      "accentSoft": "#f6e4d8",
+      "facts": [
+        "34 pages",
+        "438 internal links",
+        "Undated",
+        "A4 landscape"
+      ],
+      "description": [
+        "A calm, undated digital planner with enough structure to keep the big picture in view and enough white space to actually use on a busy Tuesday. Warm terracotta, sand, cream and olive pages hold a year overview, months, weeks, days, goals, habits, self-care, meals, finances and notes — written on with a stylus rather than typed.",
+        "Eleven right-edge tabs (Home, Year, Month, Week, Day, Goals, Habits, Self-care, Meals, Finance, Notes) sit on every page, including the cover and index, and a clickable page-number marker on every page returns you to the index. Nothing is dated, so you can start any day and reuse it next year. It is a finished PDF with real internal links, not a blank template or a text-editable file; links were validated at PDF level, not inside each app."
+      ],
+      "bestFor": "GoodNotes, Notability and Xodo users — students, freelancers, small-business owners and busy households — who want a complete, good-looking planner PDF without building one from scratch.",
+      "includes": [
+        "Cover (\"A year, your way\") and an index page with eleven section cards plus ten quick links to the most-used pages",
+        "Home dashboard, year-at-a-glance with twelve mini-calendars, and a year compass page",
+        "Month at a glance, monthly goals and a monthly reset & reflection page",
+        "Weekly spread and weekly reset; daily page, daily focus and daily reflection",
+        "Goal map and 90-day goal planner; 31-day habit tracker (10 habits) and habit builder",
+        "Self-care pages (sleep & wind-down, self-care menu, mood & energy check-in) and meal planner with grocery list",
+        "Monthly budget, savings & sinking funds, bills & subscriptions, Cornell and lined notes, brain dump, contacts, four dot-grid pages and project notes"
+      ],
+      "deliverables": [
+        "../products-v2/hyperlinked-tablet-planner/hyperlinked-tablet-planner.pdf"
+      ],
+      "contentsLabel": "The sections",
+      "contents": [
+        {
+          "name": "Start · pages 1–2",
+          "detail": "Cover with an \"Open the planner\" button, then the index: eleven section cards and ten quick links."
+        },
+        {
+          "name": "Home · page 3",
+          "detail": "\"Good morning, you\" dashboard: today's focus, energy and water, gratitude, a gentle day plan, jump-back-in shortcuts and a don't-forget list."
+        },
+        {
+          "name": "Year · pages 4–5",
+          "detail": "Year at a glance with twelve empty mini-calendars, and a year compass page for your word, intentions and what matters most."
+        },
+        {
+          "name": "Month · pages 6–8",
+          "detail": "Undated monthly calendar grid, monthly goals with room to break each one down, and a monthly reset & reflection page."
+        },
+        {
+          "name": "Week · pages 9–10",
+          "detail": "Undated seven-day spread with a main focus, three priorities and little wins, plus a ten-minute weekly reset."
+        },
+        {
+          "name": "Day · pages 11–13",
+          "detail": "Daily page, daily focus with a time-blocked day, and a daily reflection page."
+        },
+        {
+          "name": "Goals · pages 14–15",
+          "detail": "Goal map (why, milestones, obstacles, support, next actions) and a 90-day planner for up to three goals."
+        },
+        {
+          "name": "Habits · pages 16–17",
+          "detail": "31-day monthly habit tracker for up to ten habits, and a habit builder around cue, routine and reward."
+        },
+        {
+          "name": "Self-care · pages 18–20",
+          "detail": "Seven-night sleep record and wind-down menu, a self-care menu, and a mood & energy check-in."
+        },
+        {
+          "name": "Meals · pages 21–22",
+          "detail": "Weekly meal planner with a categorised grocery list, plus pantry, go-to meals, use-it-up and prep pages."
+        },
+        {
+          "name": "Finance · pages 23–25",
+          "detail": "Monthly budget, savings goals and sinking funds with a debt payoff tracker, and bills & subscriptions."
+        },
+        {
+          "name": "Notes · pages 26–34",
+          "detail": "Cornell notes, lined notes, brain dump, contacts, four dot-grid pages and a project notes page."
+        }
+      ],
+      "fileSize": "574 KB"
+    },
+    {
+      "slug": "teacher-classroom-pack",
+      "title": "Teacher Classroom Organization Pack",
+      "subtitle": "Calm, ready-to-print tools for the school year: substitute sheet, weekly lesson plan grid, seating chart, roster, logs, passes, coupons, labels and more.",
+      "price": 8,
+      "category": "printables",
+      "format": "Printable PDF",
+      "formatLong": "Printable PDF (.pdf) — 18 pages, US Letter",
+      "bytes": 173918,
+      "cover": "covers/teacher-classroom-pack.svg",
+      "coverAlt": "Teacher Classroom Organization Pack cover — printable PDF, 18 pages, $8",
+      "accent": "#1f6f78",
+      "accentSoft": "#dceff1",
+      "facts": [
+        "18 pages",
+        "16 ready-to-use tools",
+        "US Letter",
+        "Print & reprint"
+      ],
+      "description": [
+        "An 18-page printable PDF that puts the pages you reach for every week into one calm, matching set: a substitute teacher info sheet, a Monday-to-Friday lesson plan grid with four blocks a day, a 25-desk seating chart, a 22-row class roster and contact log, parent communication and behaviour logs, and a supply and loan tracker.",
+        "Print-and-cut pages cover six hall passes, eight reward coupons and ten desk and name labels. Planning sheets add a small-group rotation planner, meeting and PD notes, a 12-month birthday chart, four morning starter half-sheets and a nine-task early finisher choice board. Near-black ink with one soft teal accent on white, US Letter, printable and not a typed fillable form."
+      ],
+      "bestFor": "K-8 teachers, new teachers and student teachers building a first substitute folder or desk binder, subs who want a clean info sheet to leave, and homeschool co-op or club leaders running weekly sessions.",
+      "includes": [
+        "Substitute teacher info sheet — daily schedule, before you leave, need to know, who to ask and notes for the sub",
+        "Weekly lesson plan grid (Mon–Fri, four blocks a day, this week's focus, prep and reminders, closing circle)",
+        "Seating chart with 25 numbered desk spaces, and a class roster and contact log with 22 student rows",
+        "Parent communication log (14 rows) and behaviour and incident log (12 rows) with a method key and follow-up columns",
+        "A page of six hall passes, eight reward coupons and ten desk and name labels, each with a dashed cut line",
+        "Small-group rotation planner, meeting and PD notes, 12-month birthday chart and supply and loan tracker",
+        "Four morning starter half-sheets and a nine-task early finisher choice board",
+        "How-to-use page with six setup steps and a what-to-print-first table; US Letter (8.5 × 11 in), 18 pages, embedded fonts"
+      ],
+      "deliverables": [
+        "../products-v2/teacher-classroom-pack/teacher-classroom-pack.pdf"
+      ],
+      "contentsLabel": "What's inside",
+      "contents": [
+        {
+          "name": "Cover & how to use",
+          "detail": "Pages 1–2 — six setup steps, tips and a print-first table."
+        },
+        {
+          "name": "The four core pages",
+          "detail": "Pages 3–6 — substitute info sheet, weekly lesson plan grid, seating chart (25 desks), class roster (22 rows)."
+        },
+        {
+          "name": "Logs",
+          "detail": "Pages 7–8 — parent communication log (14 rows) and behaviour and incident log (12 rows)."
+        },
+        {
+          "name": "Print & cut",
+          "detail": "Pages 9–11 — six hall passes, eight reward coupons, ten desk and name labels."
+        },
+        {
+          "name": "Planning sheets",
+          "detail": "Pages 12–15 — small-group rotation planner, meeting and PD notes, 12-month birthday chart, supply and loan tracker."
+        },
+        {
+          "name": "Extra minutes",
+          "detail": "Pages 16–18 — four morning starter half-sheets and a nine-task early finisher choice board."
+        }
+      ],
+      "fileSize": "170 KB"
+    },
+    {
+      "slug": "student-semester-planner",
+      "title": "Student Semester Planner",
+      "subtitle": "An 8-page printable term planner — class schedule, assignment tracker, exam planner, weekly study plan and grade tracker — undated, US Letter.",
+      "price": 7,
+      "category": "printables",
+      "format": "Printable PDF",
+      "formatLong": "Printable PDF (.pdf) — 8 pages, US Letter",
+      "bytes": 157237,
+      "cover": "covers/student-semester-planner.svg",
+      "coverAlt": "Student Semester Planner cover — printable PDF, 8 pages, $7",
+      "accent": "#4338ca",
+      "accentSoft": "#e3e4fb",
+      "facts": [
+        "8 pages",
+        "US Letter",
+        "Undated",
+        "18 assignment rows"
+      ],
+      "description": [
+        "A printed place for the whole term: an hour-by-hour class schedule, an assignment tracker, exam prep cards, a weekly study plan, a grade tracker and a notes-and-reading log — instead of five half-used apps.",
+        "The 8 pages are undated and designed to be printed on US Letter paper and written in by hand, with selectable text and embedded fonts. Use one copy per term: the assignment tracker holds 18 rows, the grade tracker 16 assessments, the exam planner 4 exam cards and the weekly study plan 7 days × 3 study blocks. The PDF is not fillable."
+      ],
+      "bestFor": "College and upper-school students who like handwritten planning and want one printed home for classes, deadlines, exams and grades.",
+      "includes": [
+        "Cover with space for your name, term/year, school and a one-word theme for the term",
+        "Semester overview: key-dates table with 10 common milestones, your why and top 3 goals",
+        "Class schedule: hourly week grid 8 AM–6 PM Monday–Saturday, a Sunday block and online/lab/office-hours strip",
+        "Assignment tracker: 18 rows with due date, weight, status and score",
+        "Exam planner: 4 exam cards with topics to review, confidence circles and an exam-day checklist",
+        "Weekly study plan: 7 days × 3 study blocks, weekly focus, top 3 priorities and a reflection box",
+        "Grade tracker: summary boxes, 16 assessment rows and a quick GPA scale",
+        "Notes & reading log: lined notes with cues, a three-line summary and a reading table"
+      ],
+      "deliverables": [
+        "../products-v2/student-semester-planner/student-semester-planner.pdf"
+      ],
+      "contentsLabel": "The pages",
+      "contents": [
+        {
+          "name": "1 · Cover",
+          "detail": "This planner belongs to, term/year, school/program and a one-word theme for the term."
+        },
+        {
+          "name": "2 · Semester overview",
+          "detail": "Term facts, a key-dates table with 10 common milestones, my why and top 3 goals."
+        },
+        {
+          "name": "3 · Class schedule",
+          "detail": "Hourly week grid 8 AM–6 PM Monday–Saturday, a Sunday block and a strip for online, lab and office hours."
+        },
+        {
+          "name": "4 · Assignment tracker",
+          "detail": "18 assignment rows with due date, weight, status and score."
+        },
+        {
+          "name": "5 · Exam planner",
+          "detail": "4 exam cards with topics to review, confidence circles and an exam-day checklist."
+        },
+        {
+          "name": "6 · Weekly study plan",
+          "detail": "7 days × 3 study blocks, weekly focus, top 3 priorities and weekly reflection."
+        },
+        {
+          "name": "7 · Grade tracker",
+          "detail": "Summary boxes, 16 assessment rows and a quick GPA scale."
+        },
+        {
+          "name": "8 · Notes & reading log",
+          "detail": "Lined notes with cues, a summary in three lines and a reading table."
+        }
+      ],
+      "fileSize": "154 KB"
+    }
+  ]
+}
